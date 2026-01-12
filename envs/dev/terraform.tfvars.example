@@ -1,0 +1,2 @@
+# Copy this file to `terraform.tfvars` and update values for your environment.
+bucket_name = "larva-collector-upload-unique-id"
